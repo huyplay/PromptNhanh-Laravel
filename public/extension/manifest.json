@@ -1,0 +1,30 @@
+{
+    "manifest_version": 3,
+    "name": "PromptNhanh Assistant",
+    "version": "0.1.0",
+    "description": "PromptNhanh Chrome extension MVP",
+    "permissions": ["storage", "activeTab", "scripting"],
+    "host_permissions": [
+        "http://localhost/*",
+        "https://promptnhanh.com/*"
+    ],
+    "action": {
+        "default_title": "PromptNhanh",
+        "default_popup": "popup.html"
+    },
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [{
+        "matches": [
+            "https://chat.openai.com/*",
+            "https://claude.ai/*",
+            "https://gemini.google.com/*",
+            "https://copilot.microsoft.com/*",
+            "https://poe.com/*",
+            "https://chat.mistral.ai/*"
+        ],
+        "js": ["content.js"],
+        "run_at": "document_idle"
+    }]
+}

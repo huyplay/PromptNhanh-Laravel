@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+    color-scheme: dark;
+}
+
+body {
+    min-height: 100vh;
+}
+
+.site-bg {
+    background: radial-gradient(circle at 20% 10%, rgba(45, 212, 191, 0.16), transparent 35%), radial-gradient(circle at 80% 15%, rgba(59, 130, 246, 0.22), transparent 30%), linear-gradient(180deg, #04070f 0%, #02040a 100%);
+}
+
+.page-orb {
+    position: fixed;
+    z-index: 0;
+    border-radius: 9999px;
+    filter: blur(70px);
+    pointer-events: none;
+}
+
+.page-orb-one {
+    width: 12rem;
+    height: 12rem;
+    background: rgba(34, 211, 238, 0.2);
+    top: 4rem;
+    left: 8%;
+}
+
+.page-orb-two {
+    width: 17rem;
+    height: 17rem;
+    background: rgba(129, 140, 248, 0.2);
+    top: 8rem;
+    right: 10%;
+}

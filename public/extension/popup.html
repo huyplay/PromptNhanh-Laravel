@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PromptNhanh</title>
+    <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+    <main>
+        <h1>PromptNhanh</h1>
+
+        <section>
+            <label>Base URL</label>
+            <input id="baseUrl" type="text" placeholder="http://localhost" />
+            <label>Extension Token</label>
+            <input id="token" type="password" placeholder="ext_xxx" />
+            <button id="saveConfig">Save Config</button>
+            <button id="meBtn">Test /me</button>
+            <pre id="meOutput"></pre>
+        </section>
+
+        <section>
+            <label>Search Combos</label>
+            <div class="row">
+                <input id="query" type="text" placeholder="marketing" />
+                <button id="searchBtn">Search</button>
+            </div>
+            <ul id="results"></ul>
+        </section>
+
+        <section>
+            <label>Ask AI</label>
+            <textarea id="need" rows="3" placeholder="Toi can prompt cho ke hoach noi dung TikTok Shop"></textarea>
+            <button id="askBtn">Ask AI</button>
+            <ul id="askResults"></ul>
+        </section>
+
+        <section>
+            <label>Smart Fill</label>
+            <textarea id="template" rows="3" placeholder="Write a {{tone}} email about {{topic}}"></textarea>
+            <textarea id="variables" rows="3" placeholder='{"tone":"formal"}'></textarea>
+            <textarea id="context" rows="2" placeholder="topic: launching new product"></textarea>
+            <button id="fillBtn">Smart Fill</button>
+            <pre id="fillOutput"></pre>
+        </section>
+    </main>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
